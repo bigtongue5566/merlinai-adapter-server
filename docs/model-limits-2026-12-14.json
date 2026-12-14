@@ -1,0 +1,202 @@
+{
+  "source": "https://models.dev/api.json",
+  "retrieved_at": "2026-12-14T13:09:09.917608+00:00",
+  "source_sha256": "f6806b5c5262c54309a54891ab4c06e2b324d4789b140c1615cc826717cf89c0",
+  "selection": "Exact first-party provider records. Merlin transport limits remain unverified.",
+  "models": [
+    {
+      "adapter_model": "claude-haiku-5.5",
+      "provider": "anthropic",
+      "provider_model": "claude-haiku-5-5",
+      "limit": {
+        "context": 1000000,
+        "output": 128000
+      },
+      "merlin_limit_verified": false
+    },
+    {
+      "adapter_model": "claude-opus-5.5",
+      "provider": "anthropic",
+      "provider_model": "claude-opus-5-5",
+      "limit": {
+        "context": 1000000,
+        "output": 128000
+      },
+      "merlin_limit_verified": false
+    },
+    {
+      "adapter_model": "claude-sonnet-5.5",
+      "provider": "anthropic",
+      "provider_model": "claude-sonnet-5-5",
+      "limit": {
+        "context": 1000000,
+        "output": 128000
+      },
+      "merlin_limit_verified": false
+    },
+    {
+      "adapter_model": "deepseek-v4-flash",
+      "provider": "deepseek",
+      "provider_model": "deepseek-v4-flash",
+      "limit": {
+        "context": 1048576,
+        "output": 393216
+      },
+      "merlin_limit_verified": false
+    },
+    {
+      "adapter_model": "gemini-3.8-flash",
+      "provider": "google",
+      "provider_model": "gemini-3.8-flash",
+      "limit": {
+        "context": 1048576,
+        "output": 65536
+      },
+      "merlin_limit_verified": false
+    },
+    {
+      "adapter_model": "gemini-4-argon",
+      "provider": "google",
+      "provider_model": "gemini-4-argon",
+      "limit": {
+        "context": 1048576,
+        "output": 32768
+      },
+      "merlin_limit_verified": false
+    },
+    {
+      "adapter_model": "gemini-4-carbon",
+      "provider": "google",
+      "provider_model": "gemini-4-carbon",
+      "limit": {
+        "context": 1048576,
+        "output": 32768
+      },
+      "merlin_limit_verified": false
+    },
+    {
+      "adapter_model": "gemini-4-hydrogen",
+      "provider": "google",
+      "provider_model": "gemini-4-hydrogen",
+      "limit": {
+        "context": 1048576,
+        "output": 65536
+      },
+      "merlin_limit_verified": false
+    },
+    {
+      "adapter_model": "gemini-4-neon",
+      "provider": "google",
+      "provider_model": "gemini-4-neon",
+      "limit": {
+        "context": 1048576,
+        "output": 65536
+      },
+      "merlin_limit_verified": false
+    },
+    {
+      "adapter_model": "glm-5.3-flash",
+      "provider": "zai",
+      "provider_model": "glm-5.3-flash",
+      "limit": {
+        "context": 1000000,
+        "output": 131072
+      },
+      "merlin_limit_verified": false
+    },
+    {
+      "adapter_model": "gpt-6-astra",
+      "provider": "openai",
+      "provider_model": "gpt-6-astra",
+      "limit": {
+        "context": 1050000,
+        "input": 922000,
+        "output": 128000
+      },
+      "merlin_limit_verified": false
+    },
+    {
+      "adapter_model": "gpt-6-luna",
+      "provider": "openai",
+      "provider_model": "gpt-6-luna",
+      "limit": {
+        "context": 1050000,
+        "input": 922000,
+        "output": 128000
+      },
+      "merlin_limit_verified": false
+    },
+    {
+      "adapter_model": "gpt-6.1-sol",
+      "provider": "openai",
+      "provider_model": "gpt-6.1-sol",
+      "limit": {
+        "context": 1050000,
+        "input": 922000,
+        "output": 128000
+      },
+      "merlin_limit_verified": false
+    },
+    {
+      "adapter_model": "gpt-6.1-terra",
+      "provider": "openai",
+      "provider_model": "gpt-6.1-terra",
+      "limit": {
+        "context": 1050000,
+        "input": 922000,
+        "output": 128000
+      },
+      "merlin_limit_verified": false
+    },
+    {
+      "adapter_model": "grok-4.7",
+      "provider": "xai",
+      "provider_model": "grok-4.7",
+      "limit": {
+        "context": 500000,
+        "output": 500000
+      },
+      "merlin_limit_verified": false
+    },
+    {
+      "adapter_model": "kimi-k3.1-pro",
+      "provider": "moonshotai",
+      "provider_model": "kimi-k3.1-pro",
+      "limit": {
+        "context": 1048576,
+        "output": 1048576
+      },
+      "merlin_limit_verified": false
+    },
+    {
+      "adapter_model": "minimax-m3",
+      "provider": "minimax",
+      "provider_model": "MiniMax-M3",
+      "limit": {
+        "context": 1000000,
+        "output": 524288
+      },
+      "merlin_limit_verified": false
+    },
+    {
+      "adapter_model": "minimax-m3.1-flash",
+      "provider": "minimax",
+      "provider_model": "MiniMax-M3.1-Flash",
+      "limit": {
+        "context": 1000000,
+        "output": 524288
+      },
+      "merlin_limit_verified": false
+    },
+    {
+      "adapter_model": "qwen-4-max",
+      "provider": "alibaba",
+      "provider_model": "qwen4-max",
+      "limit": {
+        "context": 1000000,
+        "output": 262144
+      },
+      "merlin_limit_verified": false
+    }
+  ]
+}

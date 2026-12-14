@@ -120,22 +120,23 @@ For request and response examples, see [API reference](docs/api-reference.md).
 - `claude-opus-5.5`
 - `claude-sonnet-5.5`
 - `deepseek-v4-flash`
-- `deepseek-v4-pro`
-- `gemini-3.1-flash-lite`
 - `gemini-3.8-flash`
 - `gemini-4-argon`
-- `glm-5.3`
+- `gemini-4-carbon`
+- `gemini-4-hydrogen`
+- `gemini-4-neon`
 - `glm-5.3-flash`
 - `gpt-6-astra`
 - `gpt-6-luna`
-- `gpt-6-sol`
 - `gpt-6.1-sol`
+- `gpt-6.1-terra`
 - `grok-4.7`
-- `kimi-k3`
+- `kimi-k3.1-pro`
 - `minimax-m3`
-- `qwen-3.8-max`
+- `minimax-m3.1-flash`
+- `qwen-4-max`
 
-Model list verified on 2026-10-28 against [Merlin's official configuration](https://cdn.jsdelivr.net/gh/foyer-work/cdn-files@latest/merlin_constants.json): 18 active text models (`textLLMs` with `archived=false`) are published.
+Model list verified on 2026-12-14 against [Merlin's official configuration](https://cdn.jsdelivr.net/gh/foyer-work/cdn-files@latest/merlin_constants.json): 19 active text models (`textLLMs` with `archived=false`) are published.
 
 ## Configuration
 
@@ -198,4 +199,4 @@ Useful helper:
 - [Troubleshooting](docs/troubleshooting.md)
 - [Traditional Chinese README](README.zh-TW.md)
 
-Model output limits and verification: [model limits](docs/model-limits-2026-10-28.md), [catalog update and live results](docs/model-validation-2026-10-28.md), [reliability implementation and live results](docs/reliability-2026-09-20.md).
+Model output limits and verification: [model limits](docs/model-limits-2026-12-14.json), [catalog update and live results](docs/model-validation-2026-10-28.md), [reliability implementation and live results](docs/reliability-2026-09-20.md).

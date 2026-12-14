@@ -1,0 +1,43 @@
+{
+  "source": "https://cdn.jsdelivr.net/gh/foyer-work/cdn-files@latest/merlin_constants.json",
+  "retrieved_at": "2026-12-14T13:09:08.884637+00:00",
+  "source_sha256": "d2a92eedc59cf5716afbdf7ef60b35de469e89a536cfdf9e3f1bab09ee533bf6",
+  "active_models": [
+    "claude-haiku-5.5",
+    "claude-opus-5.5",
+    "claude-sonnet-5.5",
+    "deepseek-v4-flash",
+    "gemini-3.8-flash",
+    "gemini-4-argon",
+    "gemini-4-carbon",
+    "gemini-4-hydrogen",
+    "gemini-4-neon",
+    "glm-5.3-flash",
+    "gpt-6-astra",
+    "gpt-6-luna",
+    "gpt-6.1-sol",
+    "gpt-6.1-terra",
+    "grok-4.7",
+    "kimi-k3.1-pro",
+    "minimax-m3",
+    "minimax-m3.1-flash",
+    "qwen-4-max"
+  ],
+  "added": [
+    "gemini-4-carbon",
+    "gemini-4-hydrogen",
+    "gemini-4-neon",
+    "gpt-6.1-terra",
+    "kimi-k3.1-pro",
+    "minimax-m3.1-flash",
+    "qwen-4-max"
+  ],
+  "removed": [
+    "deepseek-v4-pro",
+    "gemini-3.1-flash-lite",
+    "glm-5.3",
+    "gpt-6-sol",
+    "kimi-k3",
+    "qwen-3.8-max"
+  ]
+}
