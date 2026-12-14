@@ -119,22 +119,23 @@ docker compose down
 - `claude-opus-5.5`
 - `claude-sonnet-5.5`
 - `deepseek-v4-flash`
-- `deepseek-v4-pro`
-- `gemini-3.1-flash-lite`
 - `gemini-3.8-flash`
 - `gemini-4-argon`
-- `glm-5.3`
+- `gemini-4-carbon`
+- `gemini-4-hydrogen`
+- `gemini-4-neon`
 - `glm-5.3-flash`
 - `gpt-6-astra`
 - `gpt-6-luna`
-- `gpt-6-sol`
 - `gpt-6.1-sol`
+- `gpt-6.1-terra`
 - `grok-4.7`
-- `kimi-k3`
+- `kimi-k3.1-pro`
 - `minimax-m3`
-- `qwen-3.8-max`
+- `minimax-m3.1-flash`
+- `qwen-4-max`
 
-模型清單於 2026-10-28 核對 [Merlin 官方設定](https://cdn.jsdelivr.net/gh/foyer-work/cdn-files@latest/merlin_constants.json)，共 18 個模型，僅公布未封存的文字模型（`textLLMs` 中 `archived=false`）。
+模型清單於 2026-12-14 核對 [Merlin 官方設定](https://cdn.jsdelivr.net/gh/foyer-work/cdn-files@latest/merlin_constants.json)，共 19 個模型，僅公布未封存的文字模型（`textLLMs` 中 `archived=false`）。
 
 ## 環境設定
 
@@ -194,4 +195,4 @@ LOG_TO_FILE=false
 - [Troubleshooting](docs/troubleshooting.md)
 - [English README](README.md)
 
-模型輸出上限與驗證：[模型上限表](docs/model-limits-2026-10-28.md)、[模型更新及實測紀錄](docs/model-validation-2026-10-28.md)、[可靠性改造及實測紀錄](docs/reliability-2026-09-20.md)。
+模型輸出上限與驗證：[模型上限表](docs/model-limits-2026-12-14.json)、[模型更新及實測紀錄](docs/model-validation-2026-10-28.md)、[可靠性改造及實測紀錄](docs/reliability-2026-09-20.md)。

@@ -14,19 +14,19 @@ from test_emulated_tools import TOOL, call, envelope, upstream
 
 class ModelTokenLimitsTests(unittest.TestCase):
     def test_published_models_match_active_merlin_snapshot(self):
-        snapshot = Path(__file__).resolve().parents[1] / "docs/model-catalog-2026-10-28.json"
+        snapshot = Path(__file__).resolve().parents[1] / "docs/model-catalog-2026-12-14.json"
         expected = json.loads(snapshot.read_text(encoding="utf-8"))["active_models"]
         self.assertEqual(list(SUPPORTED_MODELS), expected)
 
     def test_all_catalog_limits_match_reviewed_snapshot(self):
-        snapshot = Path(__file__).resolve().parents[1] / "docs/model-limits-2026-10-28.json"
+        snapshot = Path(__file__).resolve().parents[1] / "docs/model-limits-2026-12-14.json"
         expected = {row["adapter_model"]: row["limit"]["output"]
                     for row in json.loads(snapshot.read_text(encoding="utf-8"))["models"]}
         self.assertEqual(MODEL_MAX_OUTPUT_TOKENS, expected)
         self.assertEqual(set(SUPPORTED_MODELS), set(expected))
 
     def test_models_endpoint_publishes_exact_context_input_output_capacities(self):
-        snapshot = Path(__file__).resolve().parents[1] / "docs/model-limits-2026-10-28.json"
+        snapshot = Path(__file__).resolve().parents[1] / "docs/model-limits-2026-12-14.json"
         expected = {row["adapter_model"]: row["limit"]
                     for row in json.loads(snapshot.read_text(encoding="utf-8"))["models"]}
         with patch("merlinai_adapter_server.security.ADAPTER_API_KEY", "test-key"), TestClient(app) as client:
@@ -39,7 +39,7 @@ class ModelTokenLimitsTests(unittest.TestCase):
             self.assertLessEqual(limits["output"], limits["context"])
             if "input" in limits:
                 self.assertLessEqual(limits["input"], limits["context"])
-        self.assertNotIn("input", actual["glm-5.3"])
+        self.assertNotIn("input", actual["glm-5.3-flash"])
         self.assertEqual(actual["gpt-6-luna"]["input"], 922000)
 
     def test_model_defaults_and_explicit_limits_reach_transport_in_both_modes(self):
@@ -77,6 +77,16 @@ class ModelTokenLimitsTests(unittest.TestCase):
                             json={"model": model, "messages": [], "stream": stream, "max_tokens": ceiling + 1})
                     self.assertEqual(response.status_code, 422)
                     network.assert_not_called()
+
+    def test_archived_model_budgets_are_preserved_for_existing_sessions(self):
+        previous = Path(__file__).resolve().parents[1] / "docs/model-limits-2026-10-28.json"
+        for row in json.loads(previous.read_text(encoding="utf-8"))["models"]:
+            model = row["adapter_model"]
+            if model not in SUPPORTED_MODELS:
+                self.assertEqual(resolve_max_tokens(model, None), row["limit"]["output"])
+        self.assertEqual(resolve_max_tokens("qwen-3.8-max", 8192), 131072)
+        self.assertEqual(resolve_max_tokens("qwen-4-max", 8192), 8192)
+        self.assertEqual(resolve_max_tokens("qwen-4-max", None), 262144)
 
     def test_unknown_model_compatibility(self):
         self.assertEqual(resolve_max_tokens("custom-model", None), 10000)

@@ -154,6 +154,18 @@ class EmulatedToolsTests(unittest.TestCase):
                 with self.subTest(stream=stream, content=content):
                     self.assert_failure(self.post(upstream(content), stream=stream), stream)
 
+    def test_forced_call_prompt_only_offers_the_call_format(self):
+        for choice in ("required", {"type": "function", "function": {"name": "read"}}):
+            response = self.post(upstream(envelope(call())), model="gpt-6.1-terra", tool_choice=choice)
+            self.assertEqual(response.status_code, 200)
+            messages = self.payloads[-1]["messages"]
+            self.assertEqual(messages[1], {"role": "user", "content": [{"type": "text", "text": "Read fixture"}]})
+            instructions = messages[0]["content"] + messages[-1]["content"]
+            self.assertIn('"type":"tool_calls"', instructions)
+            self.assertIn('"name": "read"', instructions)
+            self.assertNotIn('"type":"message"', instructions)
+            self.assertNotIn("final answer", instructions)
+
     def test_required_and_named_are_enforced_for_both_response_modes(self):
         for stream in (False, True):
             for choice in ("required", {"type": "function", "function": {"name": "read"}}):

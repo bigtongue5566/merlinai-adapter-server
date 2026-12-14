@@ -213,7 +213,7 @@ curl http://localhost:8000/v1/models \
   "object": "list",
   "data": [
     {
-      "id": "gpt-5.5",
+      "id": "gpt-6-luna",
       "object": "model",
       "created": 1710000000,
       "owned_by": "merlin"
@@ -224,31 +224,27 @@ curl http://localhost:8000/v1/models \
 
 Published model IDs:
 
-- `claude-opus-5`
+- `claude-haiku-5.5`
 - `claude-opus-5.5`
-- `claude-sonnet-5`
 - `claude-sonnet-5.5`
 - `deepseek-v4-flash`
-- `deepseek-v4-pro`
-- `gemini-3.1-flash-lite`
 - `gemini-3.8-flash`
-- `glm-5.3`
+- `gemini-4-argon`
+- `gemini-4-carbon`
+- `gemini-4-hydrogen`
+- `gemini-4-neon`
 - `glm-5.3-flash`
-- `gpt-5.5`
-- `gpt-5.6-luna`
-- `gpt-5.6-sol`
-- `gpt-5.6-terra`
 - `gpt-6-astra`
 - `gpt-6-luna`
-- `gpt-6-sol`
 - `gpt-6.1-sol`
-- `grok-4.6`
+- `gpt-6.1-terra`
 - `grok-4.7`
-- `kimi-k3`
+- `kimi-k3.1-pro`
 - `minimax-m3`
-- `qwen-3.8-max`
+- `minimax-m3.1-flash`
+- `qwen-4-max`
 
-Model list verified on 2026-10-03 against [Merlin's official configuration](https://cdn.jsdelivr.net/gh/foyer-work/cdn-files@latest/merlin_constants.json): 23 active text models (`textLLMs` with `archived=false`) are published.
+Model list verified on 2026-12-14 against [Merlin's official configuration](https://cdn.jsdelivr.net/gh/foyer-work/cdn-files@latest/merlin_constants.json): 19 active text models (`textLLMs` with `archived=false`) are published.
 
 ## Error Behavior
 
